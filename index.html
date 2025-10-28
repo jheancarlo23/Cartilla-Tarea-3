@@ -1,0 +1,441 @@
+<!DOCT<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cartilla Digital: El Conductismo</title>
+    <!-- Carga de Tailwind CSS --><script src="https://cdn.tailwindcss.com"></script>
+    <!-- Carga de la fuente Inter --><link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Estilo para las páginas de la cartilla */
+        .cartilla-page {
+            display: none; /* Ocultas por defecto */
+            animation: fadeIn 0.5s ease-in-out;
+        }
+        .cartilla-page.active {
+            display: block; /* La página activa se muestra */
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        /* Estilos para las tablas */
+        th, td {
+            border: 1px solid #e2e8f0;
+            padding: 8px 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #f8fafc;
+        }
+
+        /* Estilos específicos para la portada */
+        .portada-bg {
+            background: linear-gradient(135deg, #3b82f6 0%, #1e40af 100%); /* Fondo degradado azul */
+            position: relative;
+            overflow: hidden;
+        }
+        .portada-bg::before {
+            content: '';
+            position: absolute;
+            top: -20%;
+            left: -20%;
+            width: 80%;
+            height: 80%;
+            background: rgba(253, 224, 71, 0.3); /* Amarillo translúcido */
+            border-radius: 50%;
+            filter: blur(80px);
+            z-index: 0;
+        }
+        .portada-bg::after {
+            content: '';
+            position: absolute;
+            bottom: -20%;
+            right: -20%;
+            width: 70%;
+            height: 70%;
+            background: rgba(59, 130, 246, 0.4); /* Azul translúcido */
+            border-radius: 50%;
+            filter: blur(70px);
+            z-index: 0;
+        }
+        .portada-content {
+            position: relative;
+            z-index: 1;
+            background: rgba(255, 255, 255, 0.9); /* Fondo blanco semi-transparente para el texto */
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            border: 5px solid; /* Marco */
+            border-image: linear-gradient(45deg, #3b82f6, #fde047) 1; /* Degradado azul-amarillo para el borde */
+        }
+    </style>
+</head>
+<body class="bg-gray-100 py-10 px-4">
+
+    <main class="max-w-4xl mx-auto bg-white rounded-lg shadow-2xl overflow-hidden">
+        <!-- Contenedor de las páginas --><div id="cartilla-container" class="p-6 md:p-12 min-h-[700px]">
+
+
+            <!-- Página 1: Portada mejorada y menos minimalista --><div id="page-1" class="cartilla-page active portada-bg">
+                <div class="portada-content flex flex-col items-center justify-center p-4">
+                    <!-- Logo UNAD --><img src="https://images.seeklogo.com/logo-png/37/2/unad-universidad-nacional-abierta-y-a-distancia-logo-png_seeklogo-377656.png" alt="Logo UNAD" class="w-1/2 max-w-[250px] mx-auto mb-6">
+
+                    <h1 class="text-4xl md:text-5xl font-bold text-blue-800 mb-4">Cartilla Digital: El Conductismo</h1>
+                    <p class="text-xl md:text-2xl text-gray-700 mb-8">Un análisis de sus principales teóricos y sus aportes</p>
+                    
+                    
+                    <div class="mt-8">
+                        <h3 class="text-lg font-semibold text-gray-800 mb-3">Integrantes:</h3>
+                        <ul class="space-y-1 text-gray-700 text-base md:text-lg">
+                            <li>Natalia Hincapie Zambrano</li>
+                            <li>Eduwin Ernesto Mendez Bautista</li>
+                            <li>Nayive Nieto Gonzalez</li>
+                            <li>Camila Tabares Sanchez</li>
+                            <li>Jhean Carlo Rios Lopez</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Página 2: Introducción y Objeto de Estudio --><div id="page-2" class="cartilla-page space-y-6">
+                <h2 class="text-3xl font-bold text-blue-700 mb-6 border-b-2 pb-2">Introducción</h2>
+                <p class="text-lg text-gray-700 leading-relaxed">
+                    El conductismo es una de las corrientes fundamentales de la psicología moderna. A diferencia de otros enfoques que se centraban en la introspección o el subconsciente, el conductismo postula que la psicología debe ser una ciencia objetiva, centrada en el estudio del comportamiento observable.
+                </p>
+                <p class="text-lg text-gray-700 leading-relaxed">
+                    Esta cartilla explora sus orígenes, sus teóricos clave y el impacto duradero que han tenido sus teorías en la comprensión de cómo aprendemos, nos adaptamos y modificamos nuestra conducta.
+                </p>
+
+                <h2 class="text-3xl font-bold text-blue-700 mb-6 border-b-2 pb-2 pt-8">Objeto de Estudio del Conductismo</h2>
+                <p class="text-lg text-gray-700 leading-relaxed bg-blue-50 p-6 rounded-lg border border-blue-200">
+                    El objeto de estudio del conductismo está centrado en todo lo que se puede observar a través de diferentes <b>estímulos, respuestas y consecuencias</b> de las mismas.
+                </p>
+                <p class="text-lg text-gray-700 leading-relaxed">
+                    Y dichas respuestas se pueden predecir, entender y modificar según el entorno y aprendizaje de nuevas formas.
+                </s'p>
+            </div>
+
+            <!-- Página 3: Iván Pavlov --><div id="page-3" class="cartilla-page">
+                <h2 class="text-3xl font-bold text-blue-700 mb-6">Teóricos Principales: Iván Pavlov</h2>
+                <div class="flex flex-col md:flex-row gap-6 items-center">
+                                        <p class="text-gray-700 leading-relaxed text-lg">
+                        Ivan Pavlov fue un fisiólogo ruso conocido por ser uno de los fundadores del conductismo. Su principal aporte fue la <b>teoría del condicionamiento clásico</b>, la cual explica cómo los seres humanos y los animales pueden aprender nuevas conductas a través de asociaciones.
+                    </p>
+                </div>
+                <p class="text-gray-700 leading-relaxed mt-4">
+                    Pavlov descubrió este principio al observar que los perros comenzaban a salivar no solo cuando veían comida, sino también al escuchar los pasos del asistente que los alimentaba. A partir de esto, desarrolló su teoría:
+                </p>
+                
+                <h3 class="text-xl font-semibold text-gray-800 mt-6 mb-4">Componentes del Condicionamiento Clásico</h3>
+                <div class="overflow-x-auto">
+                    <table class="w-full">
+                        <thead>
+                            <tr>
+                                <th>Componente</th>
+                                <th>Descripción</th>
+                                <th>Ejemplo (Perros de Pavlov)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="font-medium">Estímulo Incondicionado (EI)</td>
+                                <td>Algo que provoca una respuesta natural.</td>
+                                <td>La comida.</td>
+                            </tr>
+                            <tr>
+                                <td class="font-medium">Respuesta Incondicionada (RI)</td>
+                                <td>La reacción natural ante ese estímulo.</td>
+                                <td>Salivación al ver comida.</td>
+                            </tr>
+                            <tr>
+                                <td class="font-medium">Estímulo Neutro (EN)</td>
+                                <td>Algo que inicialmente no provoca respuesta.</td>
+                                <td>Un sonido o una campana.</td>
+                            </tr>
+                            <tr>
+                                <td class="font-medium">Estímulo Condicionado (EC)</td>
+                                <td>El estímulo neutro tras asociarse con el EI.</td>
+                                <td>El sonido de la campana.</td>
+                            </tr>
+                            <tr>
+                                <td class="font-medium">Respuesta Condicionada (RC)</td>
+                                <td>La respuesta aprendida al Estímulo Condicionado.</td>
+                                <td>Salivar al oír la campana.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Página 4: John B. Watson --><div id="page-4" class="cartilla-page">
+                <h2 class="text-3xl font-bold text-blue-700 mb-6">Teóricos Principales: John B. Watson</h2>
+                
+                <div class="flex flex-col md:flex-row-reverse gap-6 items-center">
+                                        <div class="space-y-4 text-lg text-gray-700 leading-relaxed">
+                        <p>
+                            La teoría de Watson propone que la psicología debe basarse en lo <b>medible, tangible y observable</b> de la conducta, rechazando totalmente la psicología con tendencia mentalista.
+                        </p>
+                        <p>
+                            Más bien afirmaba que se debía indagar en los efectos del pasado por conductas en el presente. Propone la teoría del condicionamiento clásico, basado en un estímulo que conlleva una respuesta, siempre que haya una conducta un estímulo la antecede.
+                        </p>
+                    </div>
+                </div>
+
+                <blockquote class="mt-8 p-6 bg-gray-100 border-l-4 border-blue-500 text-xl font-medium text-gray-800 italic">
+                    "La psicología, tal como la ve el conductista, es una rama experimental puramente objetiva de la ciencia natural. Su objetivo teórico es la predicción y el control de la conducta."
+                    <span class="block text-right mt-2 not-italic text-base font-normal">— John B. Watson</span>
+                </blockquote>
+            </div>
+
+            <!-- Página 5: B.F. Skinner --><div id="page-5" class="cartilla-page">
+                <h2 class="text-3xl font-bold text-blue-700 mb-6">Teóricos Principales: B.F. Skinner</h2>
+                
+                <div class="flex flex-col md:flex-row gap-6 items-center">
+                                        <div class="space-y-4 text-lg text-gray-700 leading-relaxed">
+                        <p>
+                            Según Burrhus Frederic Skinner y su teoría del conductismo, las acciones del comportamiento humano no pasan solo al azar, son derivadas de nuestras experiencias y de las consecuencias del entorno donde nos desarrollamos. A este enfoque lo llamó <b>conductismo radical</b>.
+                        </p>
+                        <p>
+                            La propuesta de Skinner, el <b>condicionamiento operante</b>, se basa en que las conductas del comportamiento se pueden fortalecer o debilitar, dependiendo de la reacción que se obtenga después de ellas.
+                        </p>
+                    </div>
+                </div>
+
+                <h3 class="text-xl font-semibold text-gray-800 mt-6 mb-4">Condicionamiento Operante</h3>
+                <div class="overflow-x-auto">
+                    <table class="w-full">
+                        <thead >
+                            <tr>
+                                <th>Concepto</th>
+                                <th>Efecto en la Conducta</th>
+                                <th>Descripción</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="font-medium">Refuerzo</td>
+                                <td class="text-green-600 font-medium">Fortalece (aumenta)</td>
+                                <td>Si una acción tiene un resultado beneficioso, es probable que se repita.</td>
+                            </tr>
+                            <tr>
+                                <td class="font-medium">Castigo</td>
+                                <td class="text-red-600 font-medium">Debilita (disminuye)</td>
+                                <td>Si la acción tiene un resultado desfavorable, se tenderá a evitar.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p class="text-gray-700 leading-relaxed mt-6 text-lg">
+                    Sus ideales en la actualidad son aplicados en campos como la <b>educación</b> (incentivando el aprendizaje), en la <b>psicología clínica</b> (en el manejo de problemas de conducta) y en el <b>ámbito laboral</b> (con el fin de incentivar el rendimiento y la motivación).
+                </p>
+            </div>
+
+            <!-- Página 6: Edward C. Tolman --><div id="page-6" class="cartilla-page">
+                <h2 class="text-3xl font-bold text-blue-700 mb-6">Teóricos Principales: Edward C. Tolman</h2>
+                
+                
+                <p class="text-lg text-gray-700 leading-relaxed my-6">
+                    Los principales aportes de Tolman se centran en demostrar que el aprendizaje <b>no es una simple asociación mecánica</b> entre estímulos y respuestas, sino que <b>implica procesos mentales</b>. Reintrodujo el estudio de la intencionalidad (propósito) y la cognición.
+                </p>
+                
+                <h3 class="text-xl font-semibold text-gray-800 mt-6 mb-4">Conceptos Clave de Tolman</h3>
+                <ul class="list-disc list-outside space-y-3 pl-6 text-gray-700 text-lg">
+                    <li>
+                        <b>Comportamiento Molar vs. Molecular:</b> Propuso estudiar la conducta de manera molar (actos de conducta completos, orientados a una meta e intencionales), en contraposición al análisis molecular (simples reacciones musculares).
+                    </li>
+                    <li>
+                        <b>Teoría del Aprendizaje Latente:</b> Sostiene que el aprendizaje puede ocurrir incluso en ausencia de un refuerzo o recompensa inmediata. El conocimiento se adquiere, pero solo se manifiesta cuando hay un incentivo.
+                    </li>
+                    <li>
+                        <b>Teoría de los Mapas Cognitivos:</b> Propone que los organismos no aprenden secuencias motoras (girar a la derecha, etc.), sino que construyen <b>representaciones mentales espaciales</b> del entorno (un "mapa") que les permite ser flexibles.
+                    </li>
+                </ul>
+                <p class="text-gray-700 leading-relaxed mt-6 text-lg">
+                    Las teorías de Tolman sentaron las bases para el surgimiento de la <b>Psicología Cognitiva</b>.
+                </p>
+            </div>
+            
+            <!-- Página 7: Clark Leonard Hull --><div id="page-7" class="cartilla-page">
+                <h2 class="text-3xl font-bold text-blue-700 mb-6">Teóricos Principales: Clark Leonard Hull</h2>
+
+                <div class="flex flex-col md:flex-row gap-6 items-center">
+                                        <div class="space-y-4 text-lg text-gray-700 leading-relaxed">
+                        <p>
+                            Clark L. Hull se destacó por su intento de ver la psicología como una <b>ciencia exacta</b>. Es reconocido por su enfoque: la <b>teoría del aprendizaje por reducción del impulso</b>.
+                        </p>
+                        <p>
+                            Esta establece que las personas y animales producen cambios a partir de la falta de necesidades básicas que generan malestar o tensión (hambre, sed, cansancio...). El comportamiento cambia al saciar estas necesidades, ya que el alivio actúa como un <b>refuerzo</b>.
+                        </p>
+                    </div>
+                </div>
+
+                <h3 class="text-xl font-semibold text-gray-800 mt-6 mb-4">Conceptos Clave de Hull</h3>
+                <div class="grid md:grid-cols-2 gap-4">
+                    <div class="bg-blue-50 p-4 rounded-lg border border-blue-200">
+                        <h4 class="font-bold text-blue-800 text-lg">Impulso</h4>
+                        <p class="text-gray-700">La necesidad que nos impulsa a actuar (ej. hambre).</p>
+                    </div>
+                    <div class="bg-green-50 p-4 rounded-lg border border-green-200">
+                        <h4 class="font-bold text-green-800 text-lg">Hábito</h4>
+                        <p class="text-gray-700">La acción que aprendemos para saciar esa necesidad (ej. buscar comida).</p>
+                    </div>
+                </div>
+                
+                <h3 class="text-xl font-semibold text-gray-800 mt-6 mb-4">Ejemplo Cotidiano (Hull)</h3>
+                <p class="text-gray-700 leading-relaxed text-lg bg-gray-50 p-4 rounded-lg border">
+                    Angie, estudia y trabaja desde su casa, al terminar su jornada se siente muy estresada y agotada mentalmente (<b>Impulso</b>). Se le ocurre la idea de salir a dar un paseo. Al regresar nota bienestar y alivio (<b>Refuerzo</b>). Ella asocia la caminata como refuerzo, por lo cual lo repite constantemente convirtiéndolo en un <b>hábito aprendido</b>.
+                </p>
+            </div>
+
+            <!-- Página 8: Ejemplo de Aplicación Real --><div id="page-8" class="cartilla-page">
+                <h2 class="text-3xl font-bold text-blue-700 mb-6">Aplicación: Caso Real (Skinner)</h2>
+                
+                <h3 class="text-2xl font-semibold text-gray-800 mb-4">El Estudio y el Refuerzo Positivo</h3>
+                
+                <div class="bg-yellow-50 border-l-4 border-yellow-400 p-6 space-y-4 text-lg text-gray-700 leading-relaxed rounded-r-lg">
+                    <p>
+                        Los alumnos de la institución educativa San Fernando tienen entrega de notas. Al verificar, 5 estudiantes presentan un rendimiento académico bajo. Se dialoga con ellos y se nota la falta de interés.
+                    </p>
+                    <p>
+                        Con el fin de cambiar esta conducta, los padres de familia deciden <b>incentivar</b> a los estudiantes: cada vez que realizan sus actividades educativas y estudios con dedicación, los felicitan y les permiten ver sus programas favoritos en la televisión o salir de casa con sus amigos.
+                    </p>
+                    <p>
+                        Al pasar las semanas, los estudiantes asocian estudiar con un resultado beneficioso (<b>refuerzo</b>), incentivando su aprendizaje con más frecuencia y sin que se lo pidan.
+                    </p>
+                </div>
+                
+                <h3 class="text-xl font-semibold text-gray-800 mt-6 mb-4">Análisis Conductista</h3>
+                <p class="text-lg text-gray-700 leading-relaxed bg-gray-100 p-6 rounded-lg border">
+                    Basándonos en el <b>condicionamiento operante de Skinner</b>, la conducta deseada (mejora del rendimiento académico) es generada debido al <b>refuerzo positivo</b> (la felicitación y los permisos concedidos).
+                </p>
+            </div>
+
+            <!-- Página 9: Conclusiones --><div id="page-9" class="cartilla-page">
+                <h2 class="text-3xl font-bold text-blue-700 mb-6">Conclusiones</h2>
+                
+                <div class="space-y-6">
+                    <div class="bg-blue-50 p-6 rounded-lg border border-blue-200">
+                        <h3 class="text-xl font-semibold text-blue-800 mb-2">Conclusión 1</h3>
+                        <p class="text-lg text-gray-700 leading-relaxed">
+                            Como conclusión a las teorías de los autores mencionados tenemos que ellos coinciden en que la conducta humana se puede medir, modificar y observar. El conductismo permitió entender la mente humana y así llegar a desarrollar principios claves para la motivación y adaptación que se siguen implementando en la educación como ámbito amplio y la psicoterapia entre otros.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-green-50 p-6 rounded-lg border border-green-200">
+                        <h3 class="text-xl font-semibold text-green-800 mb-2">Conclusión 2</h3>
+                        <p class="text-lg text-gray-700 leading-relaxed">
+                            Las teorías conductistas demostraron que la conducta puede aprenderse, modificarse y desaprender mediante la asociación de estímulos, recompensas y castigos. Esto tuvo una gran influencia en ámbitos como la educación, donde se aplican técnicas de refuerzo positivo, y en la Psicología clínica, donde surgieron terapias basadas en el aprendizaje, como la terapia conductual y cognitivo-conductual.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Página 10: Referencias --><div id="page-10" class="cartilla-page">
+                <h2 class="text-3xl font-bold text-blue-700 mb-6">Referencias Bibliográficas</h2>
+                
+                <ul class="space-y-3 text-sm text-gray-600 list-disc list-outside pl-5">
+                    <li>Antolínez, D. (2020). Revisitando a John B. Watson y la epistemología inaugural del conductismo. <i>Epistemología e historia de la ciencia, 5(1)</i>, 5-25.</li>
+                    <li>Ardila, R. (2013). Los orígenes del conductismo, Watson y el manifiesto conductista de 1913. <i>Revista Latinoamericana de Psicología, 45(2)</i>, 315-319.</li>
+                    <li>Bustos, J. F., et al. (2015). <i>Enfoques clásicos de la psicología.</i> [PDF]. Repositorio Institucional UNAD.</li>
+                    <li>Pellón, R. (2013). Watson, Skinner y algunas disputas dentro del conductismo. <i>Revista Colombiana de Psicología, 22(2)</i>, 389-399.</li>
+                    <li>Sáiz, M. y Anguera, B. (2013). <i>Historia de la psicología.</i> Editorial UOC.</li>
+                    <li>Pérez, E (2023). <i>El conductismo: enfoque clásico de la psicología.</i> [Objeto_virtual_de_aprendizaje_OVA]. Repositorio Institucional UNAD.</li>
+                    <li>Ivan P. Pavlov. (1927). <i>Conditioned reflexes: An investigation of the physiological activity of the cerebral cortex</i> (G. V. Anrep, Trans.). Oxford University Press.</li>
+                    <li>Charles G. Morris & Albert A. Maisto. <i>Psychology: An Introduction (o Understanding Psychology)</i> - Pearson.</li>
+                    <li>Pávlov, I. P. (1927). <i>Conditioned Reflexes: An Investigation of the Physiological Activity of the Cerebral Cortex.</i> Oxford University Press.</li>
+                    <li>Figueroba, A. (2017, julio 24). <i>Clark L. Hull: biografía, teoría y aportaciones.</i> pymOrganization.</li>
+                    <li>Rodríguez, E. M. (2018, diciembre 5). <i>Clark L. Hull y el conductismo deductivo.</i> La Mente es Maravillosa.</li>
+                </ul>
+            </div>
+
+        </div>
+
+        <!-- Botonera de Navegación --><footer class="bg-gray-50 border-t border-gray-200 p-4 flex items-center justify-between">
+            <button
+                id="prev-btn"
+                class="bg-blue-600 text-white font-semibold py-2 px-6 rounded-lg shadow hover:bg-blue-700 transition duration-300 disabled:opacity-50 disabled:cursor-not-allowed"
+            >
+                Anterior
+            </button>
+            <div id="page-indicator" class="text-sm font-medium text-gray-600">
+                Página 1 de 10
+            </div>
+            <button
+                id="next-btn"
+                class="bg-blue-600 text-white font-semibold py-2 px-6 rounded-lg shadow hover:bg-blue-700 transition duration-300 disabled:opacity-50 disabled:cursor-not-allowed"
+            >
+                Siguiente
+            </button>
+        </footer>
+    </main>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            let currentPage = 1;
+            const totalPages = 10;
+            const pages = document.querySelectorAll('.cartilla-page');
+            const prevBtn = document.getElementById('prev-btn');
+            const nextBtn = document.getElementById('next-btn');
+            const pageIndicator = document.getElementById('page-indicator');
+
+            function showPage(pageNumber) {
+                // Ocultar todas las páginas
+                pages.forEach(page => {
+                    page.classList.remove('active');
+                });
+                
+                // Mostrar la página correcta
+                const activePage = document.getElementById(`page-${pageNumber}`);
+                if (activePage) {
+                    activePage.classList.add('active');
+                }
+                
+                // Actualizar indicador
+                pageIndicator.textContent = `Página ${pageNumber} de ${totalPages}`;
+                
+                // Actualizar botones
+                updateButtons();
+            }
+
+            function updateButtons() {
+                // Deshabilitar botón "Anterior" en la primera página
+                prevBtn.disabled = currentPage === 1;
+                
+                // Deshabilitar botón "Siguiente" en la última página
+                nextBtn.disabled = currentPage === totalPages;
+            }
+
+            // Event Listeners para los botones
+            prevBtn.addEventListener('click', () => {
+                if (currentPage > 1) {
+                    currentPage--;
+                    showPage(currentPage);
+                    // Mover el scroll al inicio de la cartilla
+                    window.scrollTo(0, 0);
+                }
+            });
+
+            nextBtn.addEventListener('click', () => {
+                if (currentPage < totalPages) {
+                    currentPage++;
+                    showPage(currentPage);
+                    // Mover el scroll al inicio de la cartilla
+                    window.scrollTo(0, 0);
+                }
+            });
+
+            // Mostrar la primera página al cargar
+            showPage(currentPage);
+        });
+    </script>
+
+</body>
+</html>
+
